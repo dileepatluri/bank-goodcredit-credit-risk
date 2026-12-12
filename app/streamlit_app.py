@@ -28,10 +28,32 @@ sys.path.insert(0, str(PROJECT_ROOT / "src"))
 
 @st.cache_resource
 def load_artifacts():
-    with open(PROJECT_ROOT / "models" / "credit_risk_model.pkl", "rb") as f:
-        model = pickle.load(f)
     with open(PROJECT_ROOT / "models" / "feature_columns.json") as f:
         meta = json.load(f)
+    try:
+        with open(PROJECT_ROOT / "models" / "credit_risk_model.pkl", "rb") as f:
+            model = pickle.load(f)
+        # smoke-test the unpickled model (catches sklearn version mismatch)
+        model.predict_proba(pd.DataFrame(
+            [[meta["feature_medians"].get(c, 0) for c in meta["feature_columns"]]],
+            columns=meta["feature_columns"]))
+    except Exception:
+        # Pickle was trained under a different scikit-learn version:
+        # retrain the identical pipeline from the feature matrix instead.
+        from sklearn.ensemble import RandomForestClassifier
+        from sklearn.impute import SimpleImputer
+        from sklearn.pipeline import Pipeline
+        frame = pd.read_csv(PROJECT_ROOT / "data" / "processed" / "feature_matrix.csv")
+        X = frame[meta["feature_columns"]]
+        y = frame["Bad_label"]
+        model = Pipeline([
+            ("imputer", SimpleImputer(strategy="median")),
+            ("model", RandomForestClassifier(
+                n_estimators=500, max_depth=6, min_samples_leaf=10,
+                class_weight="balanced_subsample",
+                random_state=42, n_jobs=-1)),
+        ])
+        model.fit(X, y)
     return model, meta
 
 
