@@ -1,0 +1,158 @@
+feature,gain,method
+log1p_feature_7,0.09427064217730918,impurity importance
+log1p_feature_35,0.06556130770437901,impurity importance
+days_entry_to_open,0.06261782126597254,impurity importance
+feature_30,0.054962606443666774,impurity importance
+days_feature2_to_open,0.05442610804128836,impurity importance
+log1p_feature_52,0.04961554674728283,impurity importance
+existing_relationship_months,0.03786981587843967,impurity importance
+bureau_score_like_feature_3,0.0376752349483682,impurity importance
+age_at_open,0.031174525508276003,impurity importance
+feature_40,0.026385259061728485,impurity importance
+years_since_feature_39,0.02223258118030841,impurity importance
+feature_1_Titanium Deligh,0.02192650739846734,impurity importance
+feature_65,0.01974690101301783,impurity importance
+feature_41,0.019441580617272216,impurity importance
+feature_1_Golf Card,0.018582158696563027,impurity importance
+feature_36_Private Ltd. Co.,0.01785210531174769,impurity importance
+feature_32_Rente,0.015848837441216006,impurity importance
+feature_64,0.015570630418793594,impurity importance
+feature_50_N,0.014612344387089487,impurity importance
+feature_56,0.014357650309440598,impurity importance
+feature_71,0.013440490040515585,impurity importance
+feature_50_Y,0.013078200730171618,impurity importance
+feature_23_N,0.012521151178140398,impurity importance
+feature_51_Missing,0.012130400898820436,impurity importance
+feature_53_missing,0.012119062818574944,impurity importance
+feature_26,0.011836325536712154,impurity importance
+feature_23_Y,0.00951419787749687,impurity importance
+feature_32_Self,0.00768960001503427,impurity importance
+feature_37_Missing,0.007636898574836859,impurity importance
+feature_27_Missing,0.007021221822173804,impurity importance
+feature_24_@YAHOO.CO.IN,0.006759941354593104,impurity importance
+feature_24_@GMAIL.COM,0.006276626757395167,impurity importance
+feature_37_Banking/Financial Services,0.00623219062793635,impurity importance
+feature_32_Paren,0.006150294101829288,impurity importance
+feature_34,0.005245265798434196,impurity importance
+feature_27_Graduate,0.005235863296522117,impurity importance
+feature_25,0.005223036400932609,impurity importance
+feature_36_Public Ltd Co.,0.0051801302932913676,impurity importance
+feature_43_Other,0.004991269120925204,impurity importance
+feature_4,0.0049626258221765005,impurity importance
+feature_14,0.004887021976350384,impurity importance
+feature_51_HDFC Bank,0.004860663474392734,impurity importance
+feature_67,0.004810529584348806,impurity importance
+feature_72_O,0.004801501135583249,impurity importance
+feature_36_Missing,0.004768253064027699,impurity importance
+feature_72_R,0.004736931796466666,impurity importance
+log1p_enquiry_amt_max,0.0045467596889178724,impurity importance
+feature_43_New Delhi,0.00434415665655614,impurity importance
+feature_28_New Delhi,0.004139254944279591,impurity importance
+enquiry_amt_max,0.004117142380884667,impurity importance
+feature_3_missing,0.004110623272022264,impurity importance
+days_since_last_enquiry,0.003696664835778038,impurity importance
+max_freq_enquiry,0.003685016167991421,impurity importance
+feature_2_missing,0.0036080842090727627,impurity importance
+mean_diff_open_enquiry_dt,0.0035447320564204066,impurity importance
+enquiry_count,0.00349024602224468,impurity importance
+enquiry_amt_mean,0.0034582331451461614,impurity importance
+feature_24_Other,0.0032808845259423704,impurity importance
+feature_43_Noida,0.003113175169892765,impurity importance
+feature_27_Post-Graduate,0.003113090775275805,impurity importance
+feature_43_Gurgaon,0.0028748024858344387,impurity importance
+feature_28_Gurgaon,0.002869164448258579,impurity importance
+feature_33_Y,0.002804524440067252,impurity importance
+feature_51_State Bank of India,0.002652236295580715,impurity importance
+feature_11_Y,0.002597431900993088,impurity importance
+feature_33_N,0.0025591855014855318,impurity importance
+log1p_enquiry_amt_mean,0.002530784565493898,impurity importance
+feature_11_N,0.002431755031475699,impurity importance
+feature_51_Citibank N.A.,0.0024271088768719217,impurity importance
+feature_36_MNC,0.0022986083080429585,impurity importance
+enquiry_purpose_nunique,0.0022815876640223704,impurity importance
+feature_60_Y,0.0021878118237041526,impurity importance
+feature_43_Hyderabad,0.0021575611626752852,impurity importance
+feature_43_Mumbai,0.0021343011587253917,impurity importance
+feature_60_N,0.002078142234838527,impurity importance
+feature_28_Hyderabad / Secunderabad,0.001967337500609266,impurity importance
+feature_28_Ghaziabad,0.0019501884173993486,impurity importance
+feature_24_@YAHOO.COM,0.0019182109027606029,impurity importance
+feature_28_Mumbai / Navi Mumbai / Thane,0.0014349154453585753,impurity importance
+feature_19,0.0013257707166260315,impurity importance
+feature_58_N,0.001290284986806351,impurity importance
+feature_46_PAN Card,0.0011981220806790477,impurity importance
+feature_28_Other,0.0011767666101614933,impurity importance
+has_enquiry_history,0.0011419445359683097,impurity importance
+feature_55,0.0010975268475004391,impurity importance
+feature_51_Standard Chartered Bank,0.0008958633750294551,impurity importance
+feature_36_Government Organisation,0.0008811405844171159,impurity importance
+feature_58_Y,0.0007545316529323673,impurity importance
+feature_28_Noida / Greater Noida,0.0007055282473167826,impurity importance
+feature_1_Insignia,0.0006956851882435773,impurity importance
+feature_37_Information Technology,0.0006063630546584425,impurity importance
+count_enquiry_recency_365,0.0005897859777954634,impurity importance
+feature_37_Industrial,0.0005754328619270502,impurity importance
+feature_46_Missing,0.0005270638561567395,impurity importance
+feature_43_Faridabad,0.00039973805070372747,impurity importance
+feature_78,0.0003911501634865691,impurity importance
+feature_43_Ghaziabad,0.0003189194541012781,impurity importance
+feature_37_Others,0.0002877387739435029,impurity importance
+feature_46_Passport,0.0002721497789331542,impurity importance
+feature_32_Compa,0.00022291543859123464,impurity importance
+feature_28_Bengaluru,0.0002213060377726108,impurity importance
+feature_24_@HOTMAIL.COM,0.00021041030811547951,impurity importance
+count_enquiry_recency_90,0.00020699235555458317,impurity importance
+feature_24_@REDIFFMAIL.COM,0.0001714939991749023,impurity importance
+feature_51_AXIS Bank,0.0001658101852670311,impurity importance
+feature_31,9.922939635961324e-05,impurity importance
+feature_24_Missing,9.471266637046739e-05,impurity importance
+feature_28_Faridabad,8.6398579682979e-05,impurity importance
+feature_51_Other,7.449120190604832e-05,impurity importance
+feature_51_ICICI Bank,7.115237088593222e-05,impurity importance
+feature_42,0.0,impurity importance
+feature_43_Vadodara,0.0,impurity importance
+feature_43_Chennai,0.0,impurity importance
+feature_37_Other,0.0,impurity importance
+feature_37_KPO/LPO/ITES,0.0,impurity importance
+feature_43_Bangalore,0.0,impurity importance
+feature_28_Chennai,0.0,impurity importance
+feature_24_@YAHOO.IN,0.0,impurity importance
+feature_27_Diploma,0.0,impurity importance
+feature_76,0.0,impurity importance
+feature_1_Other,0.0,impurity importance
+feature_27_Other,0.0,impurity importance
+feature_36_Proprietorship,0.0,impurity importance
+feature_28_Vadodara,0.0,impurity importance
+feature_46_Aadhar Card,0.0,impurity importance
+mean_diff_lastpaymt_opened_dt,0.0,impurity importance
+total_diff_lastpaymt_opened_dt,0.0,impurity importance
+days_since_last_payment_min,0.0,impurity importance
+acct_age_days_mean,0.0,impurity importance
+acct_age_days_max,0.0,impurity importance
+acct_closed_share,0.0,impurity importance
+acct_type_nunique,0.0,impurity importance
+acct_card_count,0.0,impurity importance
+acct_count,0.0,impurity importance
+feature_79_Other,0.0,impurity importance
+feature_79_N,0.0,impurity importance
+feature_46_Other,0.0,impurity importance
+total_cur_balance,0.0,impurity importance
+max_cur_balance,0.0,impurity importance
+total_high_credit,0.0,impurity importance
+total_creditlimit,0.0,impurity importance
+min_months_last_30_plus,0.0,impurity importance
+payment_history_max_dpd,0.0,impurity importance
+payment_history_mean_dpd,0.0,impurity importance
+payment_history_share_30_plus,0.0,impurity importance
+payment_history_avg_dpd_0_29_bucket,0.0,impurity importance
+payment_history_mean_length,0.0,impurity importance
+utilisation_trend,0.0,impurity importance
+utilisation_max,0.0,impurity importance
+Ratio_currbalance_creditlimit,0.0,impurity importance
+actualpaymentamount_mean,0.0,impurity importance
+rateofinterest_mean,0.0,impurity importance
+amt_past_due_max,0.0,impurity importance
+log1p_total_cur_balance,0.0,impurity importance
+perc_unsecured_others,0.0,impurity importance
+log1p_total_high_credit,0.0,impurity importance
+has_account_history,0.0,impurity importance
